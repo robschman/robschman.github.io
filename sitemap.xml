@@ -55,22 +55,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://beautyroutine.app/faq.html"/>
   </url>
   <url>
-    <loc>https://beautyroutine.app/cozy-picks.html</loc>
-    <lastmod>2026-07-08</lastmod>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="de" href="https://beautyroutine.app/cozy-picks.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://beautyroutine.app/en/cozy-picks.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://beautyroutine.app/cozy-picks.html"/>
-  </url>
-  <url>
-    <loc>https://beautyroutine.app/en/cozy-picks.html</loc>
-    <lastmod>2026-07-08</lastmod>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="de" href="https://beautyroutine.app/cozy-picks.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://beautyroutine.app/en/cozy-picks.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://beautyroutine.app/cozy-picks.html"/>
-  </url>
-  <url>
     <loc>https://beautyroutine.app/blog/</loc>
     <lastmod>2026-07-08</lastmod>
     <priority>0.8</priority>

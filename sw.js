@@ -1,5 +1,5 @@
 // Beauty Routine App – Service Worker
-const CACHE = 'beauty-routine-v59';
+const CACHE = 'beauty-routine-v60';
 const ASSETS = [
   '/app.html',
   '/style.css',
